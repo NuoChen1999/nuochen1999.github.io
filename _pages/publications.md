@@ -93,3 +93,41 @@ author_profile: true
   </div>
 </div>
 
+
+## Preprints & Under Review
+
+<div style="display: flex; line-height: 1.2; margin-bottom: 10px;">
+  <div style="width: 35px; flex-shrink: 0;">[3]</div>
+  <div>
+    <a href="https://arxiv.org/abs/2612.27036"
+       style="text-decoration: none; color: inherit;">
+      Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations
+    </a><br>
+    <strong>N. Chen</strong>, Y. -J. Pan<sup>†</sup>, J. Singh and J. Zhou<br>
+    <em>arXiv preprint, under review</em>, 2026
+  </div>
+</div>
+
+<div style="display: flex; line-height: 1.2; margin-bottom: 10px;">
+  <div style="width: 35px; flex-shrink: 0;">[2]</div>
+  <div>
+    <a href="https://arxiv.org/abs/2610.28769"
+       style="text-decoration: none; color: inherit;">
+      Learning-Enhanced Observer for Sensorless Task-Null-Space Compliant Control
+    </a><br>
+    <strong>N. Chen</strong>, Y. -J. Pan<sup>†</sup> and O. Toker<br>
+    <em>arXiv preprint, under review</em>, 2026
+  </div>
+</div>
+
+<div style="display: flex; line-height: 1.2; margin-bottom: 10px;">
+  <div style="width: 35px; flex-shrink: 0;">[1]</div>
+  <div>
+    <a href="https://arxiv.org/abs/2610.28761"
+       style="text-decoration: none; color: inherit;">
+      Human-Robot Interaction via Meta-Learning Based Mode Recognition and Adaptive Control
+    </a><br>
+    <strong>N. Chen</strong> and Y. -J. Pan<sup>†</sup><br>
+    <em>arXiv preprint, under review</em>, 2026
+  </div>
+</div>
