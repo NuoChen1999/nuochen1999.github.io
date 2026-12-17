@@ -76,7 +76,7 @@ author_profile: true
        style="text-decoration: none; color: inherit;">
       Real Time Vision-based Human Hand Motion Tracking and Grasping for a Robotic Manipulator with Soft Hand
     </a><br>
-    <strong>N. Chen</strong>, L. Wan, Q.G. Chen and Y. -J. Pan<sup>†</sup><br>
+    <strong>N. Chen</strong>, L. Wan, Q. G. Chen and Y. -J. Pan<sup>†</sup><br>
     <em>2023 International Congress of Canadian Society of Mechanical Engineering (CSME)</em>
   </div>
 </div>
