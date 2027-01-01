@@ -24,7 +24,7 @@ author_profile: true
 <div style="display: flex; line-height: 1.2; margin-bottom: 10px;">
   <div style="width: 35px; flex-shrink: 0;">[6]</div>
   <div>
-    <a href=""
+    <a href="https://ieeexplore.ieee.org/document/11838394"
        style="text-decoration: none; color: inherit;">
       Sensorless Neural-Network-Enhanced Momentum Observer Design and Interaction Force Control
     </a><br>
