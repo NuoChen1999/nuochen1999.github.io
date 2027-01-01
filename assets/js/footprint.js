@@ -17,7 +17,7 @@
     const world = await response.json();
     const d3 = window.d3;
     const groups = d3.group(places, p => p.countryId);
-    const flags = { '124': '🇨🇦', '840': '🇺🇸', '724': '🇪🇸', '826': '🇬🇧', '360': '🇮🇩', '643': '🇷🇺', '214': '🇩🇴', '578': '🇳🇴', '756': '🇨🇭', '528': '🇳🇱', '156': '🇨🇳' };
+    const flags = { '124': '🇨🇦', '484': '🇲🇽', '840': '🇺🇸', '724': '🇪🇸', '826': '🇬🇧', '360': '🇮🇩', '643': '🇷🇺', '214': '🇩🇴', '578': '🇳🇴', '756': '🇨🇭', '528': '🇳🇱', '156': '🇨🇳' };
     const countryLabel = id => `${flags[id] || ''} ${groups.get(id)[0].country}`.trim();
     function hideTooltip() { tooltip.hidden = true; }
     function showTooltip(event, id) {

@@ -390,5 +390,13 @@
     "years": "2026",
     "countryId": "156",
     "country": "China"
+  },
+  {
+    "name": "Cancún",
+    "lat": 21.161908,
+    "lon": -86.8515279,
+    "years": "2026",
+    "countryId": "484",
+    "country": "Mexico"
   }
 ]
